@@ -5,7 +5,7 @@
 ;; Author: Timm Lichte <timm.lichte@uni-tuebingen.de>
 ;; URL:
 ;; Version:
-;; Last modified: 2026-01-22 Thu 21:36:45
+;; Last modified: 2026-01-25 Sun 15:01:42
 ;; Package-Requires:
 ;; Keywords: convenience
 
@@ -28,6 +28,7 @@
 
 (require 'emoji)
 (require 'helm)
+(require 'helm-buffers)
 
 (defvar helm-emoji-candidate-format
   "%s   %-20s %s %s"

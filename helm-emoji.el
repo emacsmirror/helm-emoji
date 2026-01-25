@@ -3,10 +3,10 @@
 ;; Copyright (C) 2026 Timm Lichte
 
 ;; Author: Timm Lichte <timm.lichte@uni-tuebingen.de>
-;; URL:
-;; Version:
-;; Last modified: 2026-01-25 Sun 15:01:42
-;; Package-Requires:
+;; URL: https://codeberg.org/timmli/helm-emoji
+;; Version: 1.0
+;; Last modified: 2026-01-25 Sun 20:30:57
+;; Package-Requires: ((emacs "29.1") (helm "3.9.6"))
 ;; Keywords: convenience
 
 ;; This program is free software: you can redistribute it and/or modify

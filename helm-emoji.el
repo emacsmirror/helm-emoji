@@ -54,13 +54,13 @@
                     (dolist (subcategory (cdr category))
                       (dolist (emoji (cdr subcategory))
                         (push (cons emoji label) emoji-category-alist)))
-                  (dolist (emoji (cdr category))  ; Handle categories without subcategories 
+                  (dolist (emoji (cdr category))  ; Handle categories without subcategories
                     (push (cons emoji label) emoji-category-alist)))))
             (cl-loop
              for key being the hash-keys of emoji--names
              for symbol = key
              for description = (gethash key emoji--names)
-             for abbreviation = (cdr (assoc symbol helm-emojis--abbreviation-alist))
+             for abbreviation = (cdr (assoc symbol helm-emoji--abbreviation-alist))
              for category = (cdr (assoc symbol emoji-category-alist))
              for candidate-format = (format helm-emoji-candidate-format
                                             symbol
@@ -107,7 +107,7 @@ They represent the actions used in `helm-emoji'.")
 
 ;;;###autoload
 (defun helm-emoji (&optional input)
-  "Access emojis through Helm."
+  "Access emojis through Helm and optionally keep the INPUT."
   (interactive)
   (emoji--init)
   (helm :sources (list
@@ -124,7 +124,7 @@ They represent the actions used in `helm-emoji'.")
         :truncate-lines helm-buffers-truncate-lines
         :input (or input "")))
 
-(defvar helm-emojis--abbreviation-alist
+(defvar helm-emoji--abbreviation-alist
   '(("👍" . ":+1:")
     ("👎" . ":-1:")
     ("💯" . ":100:")

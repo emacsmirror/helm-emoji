@@ -1,0 +1,46 @@
+#+TITLE: helm-emoji: Select emojis with Helm
+#+AUTHOR: Timm Lichte
+
+Select emojis inside [[https://www.gnu.org/software/emacs/][Emacs]] with [[https://github.com/emacs-helm/helm][Helm]].
+
+This README uses [[https://orgmode.org/][Org mode]].
+
+** Features
+
+** Installation
+
+*** Dependencies
+
+- Helm
+- Emacs v29.1
+
+*** Installation with Melpa
+
+
+*** Installation from Codeberg
+
+Download =helm-emoji.el= to your =.emacs.d= folder and add the following code to your init file:
+
+#+BEGIN_SRC emacs-lisp
+(use-package helm-emoji
+  :load-path "relative/path/to/helm-emoji.el"))
+#+END_SRC
+
+Optionally, you can also download the tests directory.
+
+** Usage
+
+Simple as that: 
+
+=M-x helm-emoji=
+
+** Configuration
+
+
+** Ideas & plans
+
+As for my own needs, helm-emoji is currently feature-complete.  
+
+** Alternative and related Emacs packages
+
+- As of v29.1, Emacs natively supports emojis and includes functions to search an insert them: =emoji-search=, =emoji-insert=, =emoji-list=, =emoji-recent=. However, with these, one cannot combine different sources, e.g., common abbreviations, coarse categories, descriptions and recently used emojis.

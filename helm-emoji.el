@@ -5,7 +5,7 @@
 ;; Author: Timm Lichte <timm.lichte@uni-tuebingen.de>
 ;; URL: https://codeberg.org/timmli/helm-emoji
 ;; Version: 1.0
-;; Last modified: 2026-01-30 Fri 09:53:25
+;; Last modified: 2026-01-30 Fri 15:17:03
 ;; Package-Requires: ((emacs "29.1") (helm "3.9.6"))
 ;; Keywords: convenience
 
@@ -23,6 +23,8 @@
 ;; along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 ;;; Commentary:
+
+;; Select and insert emojis inside Emacs using Helm's completion mechanism.
 
 ;;; Code:
 

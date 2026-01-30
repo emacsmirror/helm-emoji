@@ -23,7 +23,12 @@
   :load-path "../../../helm-emoji"
   )
 
-;; Start helm-elfeed
+;; Reset emoji--recent
+(require 'multisession)
+(when (multisession-value emoji--recent)
+	(setf (multisession-value emoji--recent) (slot-value emoji--recent 'initial-value)))
+
+;; Start helm-elfeed 
 (switch-to-buffer "*scratch*")
 (helm-emoji)
 

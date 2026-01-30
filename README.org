@@ -3,6 +3,8 @@
 
 Select emojis inside [[https://www.gnu.org/software/emacs/][Emacs]] with [[https://github.com/emacs-helm/helm][Helm]].
 
+file:screencast.gif]]
+
 This README uses [[https://orgmode.org/][Org mode]].
 
 ** Features
@@ -35,7 +37,6 @@ Simple as that:
 =M-x helm-emoji=
 
 ** Configuration
-
 
 ** Ideas & plans
 

@@ -1,7 +1,7 @@
-#+TITLE: helm-emoji: Select emojis with Helm
+#+TITLE: helm-emoji ⛑️: Select emojis with Helm
 #+AUTHOR: Timm Lichte
 
-Select emojis inside [[https://www.gnu.org/software/emacs/][Emacs]] with [[https://github.com/emacs-helm/helm][Helm]].
+Select and insert emojis inside [[https://www.gnu.org/software/emacs/][Emacs]] using [[https://github.com/emacs-helm/helm][Helm]]'s completion mechanism.
 
 [[file:screencast.gif]]
 

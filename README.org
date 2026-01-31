@@ -18,6 +18,7 @@ This README uses [[https://orgmode.org/][Org mode]].
 
 *** Installation with Melpa
 
+Coming soon.
 
 *** Installation from Codeberg
 
@@ -29,6 +30,15 @@ Download =helm-emoji.el= to your =.emacs.d= folder and add the following code to
 #+END_SRC
 
 Optionally, you can also download the tests directory.
+
+Since Emacs v30, =use-package= can directly install from git reporitories with the =:vc= keyword:
+
+#+BEGIN_SRC emacs-lisp
+(use-package helm-emoji
+	:vc (:url "https://codeberg.org/timmli/helm-emoji"
+						:branch "main"
+						:rev :newest))
+#+END_SRC
 
 ** Usage
 

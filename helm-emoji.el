@@ -5,7 +5,7 @@
 ;; Author: Timm Lichte <timm.lichte@uni-tuebingen.de>
 ;; URL: https://codeberg.org/timmli/helm-emoji
 ;; Version: 1.0
-;; Last modified: 2026-01-30 Fri 15:17:03
+;; Last modified: 2026-01-31 Sat 09:23:54
 ;; Package-Requires: ((emacs "29.1") (helm "3.9.6"))
 ;; Keywords: convenience
 
@@ -37,10 +37,12 @@
   "Visual format of a candidate.")
 
 (defvar helm-emoji--emoji-properties-alist nil
-  "Alist of string-plist pairs which represent the emojis and their properties used in `helm-emoji'.")
+  "Alist of string-plist pairs representing emojis and their properties.
+
+If nil, it will be populated when executing `helm-emoji--make-candidates'.")
 
 (defvar helm-emoji--all-candidates nil
-  "List of string-plist pairs which represent all possible candidates used in `helm-emoji'.")
+  "List of string-plist pairs representing the complete list of candidates.")
 
 (defvar helm-emoji--abbreviation-alist nil
   "Alist of emoji symbols and their abbreviation.")

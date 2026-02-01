@@ -62,3 +62,4 @@ As for my own needs, helm-emoji is currently feature-complete.
 ** Alternative and related Emacs packages
 
 - As of v29.1, Emacs natively supports emojis and includes functions to search and insert them: =emoji-search=, =emoji-insert=, =emoji-list=, =emoji-recent=. However, with these, one cannot combine different sources during completion, e.g., common abbreviations, coarse categories, descriptions and recently used emojis.
+- [[https://codeberg.org/egirl/company-emoji][company-emoji.el]]:  backend for =company-mode= providing emoji autocompletion. I take abbreviations like =+1= for 👍 from this package.

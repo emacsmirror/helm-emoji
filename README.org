@@ -9,6 +9,11 @@ This README uses [[https://orgmode.org/][Org mode]].
 
 ** Features
 
+An emoji can be
+- selected using its abbreviation, description, or category
+- inserted
+- copied to clipboard
+
 ** Installation
 
 *** Dependencies
@@ -47,6 +52,8 @@ Simple as that:
 =M-x helm-emoji=
 
 ** Configuration
+
+There is nothing to customize 😀
 
 ** Ideas & plans
 

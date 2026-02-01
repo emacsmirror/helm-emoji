@@ -5,7 +5,7 @@
 ;; Author: Timm Lichte <timm.lichte@uni-tuebingen.de>
 ;; URL: https://codeberg.org/timmli/helm-emoji
 ;; Version: 1.0
-;; Last modified: 2026-01-31 Sat 09:23:54
+;; Last modified: 2026-02-01 Sun 14:04:53
 ;; Package-Requires: ((emacs "29.1") (helm "3.9.6"))
 ;; Keywords: convenience
 
@@ -131,6 +131,7 @@ They represent the actions used in `helm-emoji'.")
         :truncate-lines helm-buffers-truncate-lines
         :input (or input "")))
 
+;; Abbreviations are taken from `company-emojis'.
 (setq helm-emoji--abbreviation-alist
       '(("👍" . ":+1:")
         ("👎" . ":-1:")

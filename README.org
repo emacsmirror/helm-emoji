@@ -11,7 +11,7 @@ This README uses [[https://orgmode.org/][Org mode]].
 
 An emoji can be
 - selected using its abbreviation, description, or category
-- inserted to buffer
+- inserted into a buffer
 - copied to clipboard
 
 ** Installation

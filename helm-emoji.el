@@ -5,9 +5,9 @@
 ;; Author: Timm Lichte <timm.lichte@uni-tuebingen.de>
 ;; URL: https://codeberg.org/timmli/helm-emoji
 ;; Version: 1.0
-;; Last modified: 2026-02-01 Sun 14:04:53
+;; Last modified: 2026-02-01 Sun 14:19:34
 ;; Package-Requires: ((emacs "29.1") (helm "3.9.6"))
-;; Keywords: convenience
+;; Keywords: matching
 
 ;; This program is free software: you can redistribute it and/or modify
 ;; it under the terms of the GNU General Public License as published by

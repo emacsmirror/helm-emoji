@@ -5,7 +5,7 @@
 ;; Author: Timm Lichte <timm.lichte@uni-tuebingen.de>
 ;; URL: https://codeberg.org/timmli/helm-emoji
 ;; Version: 1.0
-;; Last modified: 2026-02-01 Sun 14:19:34
+;; Last modified: 2026-02-02 Mon 21:08:44
 ;; Package-Requires: ((emacs "29.1") (helm "3.9.6"))
 ;; Keywords: matching
 
@@ -119,11 +119,11 @@ They represent the actions used in `helm-emoji'.")
   (emoji--init)
   (helm :sources (list
                   (helm-build-sync-source "Recently used emojis"
-                    :candidates #'(lambda () (helm-emoji--make-candidates 'recent))
+                    :candidates (lambda () (helm-emoji--make-candidates 'recent))
                     :display-to-real nil ; Transform the selected candidate when passing it to action.
                     :action helm-emoji--actions)
                   (helm-build-sync-source "Complete list of emojis"
-                    :candidates #'(lambda () (helm-emoji--make-candidates 'all))
+                    :candidates (lambda () (helm-emoji--make-candidates 'all))
                     :display-to-real nil ; Transform the selected candidate when passing it to action.
                     :action helm-emoji--actions))
         :buffer "*helm-emoji*"

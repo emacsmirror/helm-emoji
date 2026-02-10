@@ -4,7 +4,7 @@
 
 ;; Author: Timm Lichte <timm.lichte@uni-tuebingen.de>
 ;; URL: https://codeberg.org/timmli/helm-emoji
-;; Last modified: 2026-02-06 Fri 09:42:03
+;; Last modified: 2026-02-10 Tue 21:48:36
 
 ;; This program is free software: you can redistribute it and/or modify
 ;; it under the terms of the GNU General Public License as published by
@@ -24,6 +24,8 @@
 ;; Additional data for helm-emoji.
 
 ;;; Code:
+
+(require 'json)
 
 (defun helm-emoji-data-abbrev-p (str)
   "Return non-nil if STR begins and ends with a colon."

@@ -1,0 +1,3 @@
+; -*- mode: package-recipe; -*-
+
+(helm-emoji :fetcher codeberg :repo "timmli/helm-emoji")

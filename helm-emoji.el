@@ -5,7 +5,7 @@
 ;; Author: Timm Lichte <timm.lichte@uni-tuebingen.de>
 ;; URL: https://codeberg.org/timmli/helm-emoji
 ;; Version: 1.0
-;; Last modified: 2026-02-03 Tue 18:42:21
+;; Last modified: 2026-02-11 Wed 11:59:18
 ;; Package-Requires: ((emacs "29.1") (helm "3.9.6"))
 ;; Keywords: matching
 
@@ -34,8 +34,12 @@
 (require 'helm-emoji-data)
 
 (defvar helm-emoji-candidate-format
-  "%s   %-20s %s %s"
+  "%s   %s   %s %s"
   "Visual format of a candidate.")
+
+(defface helm-emoji-description-face
+  '((t :inherit font-lock-comment-face))
+  "Font face for the descrption part.")
 
 (defvar helm-emoji--emoji-properties-alist nil
   "Alist of string-plist pairs representing emojis and their properties.
@@ -67,13 +71,17 @@ If nil, it will be populated when executing `helm-emoji--make-candidates'.")
             (cl-loop
              for key being the hash-keys of emoji--names
              for symbol = key
-             for description = (gethash key emoji--names)
+             for description = (propertize
+                                (gethash key emoji--names)
+                                'face 'helm-emoji-description-face)
              for abbreviation = (cdr (assoc symbol helm-emoji--abbreviation-alist))
-             for category = (cdr (assoc symbol emoji-category-alist))
+             for category = (propertize
+                             (concat "[" (cdr (assoc symbol emoji-category-alist)) "]")
+                             'face 'helm-emoji-description-face)
              for candidate-format = (format helm-emoji-candidate-format
                                             symbol
                                             (or abbreviation "")
-                                            (concat "[" category "]")
+                                            category
                                             description)
              for candidate-plist = `(:symbol ,symbol
                                              :category ,category

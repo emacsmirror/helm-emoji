@@ -1,7 +1,7 @@
 #+TITLE: helm-emoji ⛑️: Select emojis with Helm
 #+AUTHOR: Timm Lichte
 
-[[https://melpa.org/#/helm-emoji][file:https://melpa.org/packages/helm-emoji-badge.svg]]
+[[https://melpa.org/#/helm-emoji][https://melpa.org/packages/helm-emoji-badge.svg]]
 
 Select and insert emojis inside [[https://www.gnu.org/software/emacs/][Emacs]] using [[https://github.com/emacs-helm/helm][Helm]]'s completion mechanism.
 

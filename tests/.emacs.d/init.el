@@ -11,6 +11,45 @@
 (setq inhibit-startup-screen t
 			helm-move-to-line-cycle-in-source nil)
 
+(use-package package-build
+	:ensure t)
+(require 'package-recipe-mode)
+
+(use-package flycheck
+	:ensure t
+	;; :config
+	;; (global-flycheck-mode t)
+	)
+
+(use-package package-lint
+	:ensure t)
+
+(defun tl/perform-code-checks-in-buffer ()
+	(interactive)
+	(let ((byte-compile-warnings t)
+				(buf (current-buffer)))
+		(switch-to-buffer buf)
+		(flycheck-mode)
+		(call-interactively 'flycheck-buffer)
+		(call-interactively 'flycheck-list-errors)
+		(switch-to-buffer buf)
+		(call-interactively 'checkdoc)
+		(switch-to-buffer buf)
+		(call-interactively 'package-lint-current-buffer)
+		(switch-to-buffer buf)
+		(elisp-byte-compile-file)
+		(progn 
+			(delete-other-windows)
+			(dotimes (i 5)
+				(split-window-vertically)
+				(balance-windows))			
+			(let ((buffers '("*compilation*" "*Compile-Log*" "*Package-Lint*" "*Checkdoc Status*" "*Flycheck errors*")))
+				(dotimes (i 5)
+					(other-window 1)
+					(switch-to-buffer (nth i buffers))))
+			(other-window 1)
+			(switch-to-buffer buf))))
+
 (use-package gif-screencast
 	:ensure t)
 
@@ -29,6 +68,5 @@
 	(setf (multisession-value emoji--recent) (slot-value emoji--recent 'initial-value)))
 
 ;; Start helm-elfeed 
-(switch-to-buffer "*scratch*")
+(find-file "helm-emoji-test.el")
 (helm-emoji)
-

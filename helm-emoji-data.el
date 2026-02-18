@@ -4,7 +4,7 @@
 
 ;; Author: Timm Lichte <timm.lichte@uni-tuebingen.de>
 ;; URL: https://codeberg.org/timmli/helm-emoji
-;; Last modified: 2026-02-10 Tue 21:48:36
+;; Last modified: 2026-02-18 Wed 12:35:38
 
 ;; This program is free software: you can redistribute it and/or modify
 ;; it under the terms of the GNU General Public License as published by
@@ -25,6 +25,7 @@
 
 ;;; Code:
 
+(require 'cl-lib)
 (require 'json)
 
 (defun helm-emoji-data-abbrev-p (str)
@@ -3889,6 +3890,7 @@
 
 ;; Local Variables:
 ;; indent-tabs-mode: nil
+;; package-lint-main-file: "helm-emoji.el"
 ;; End:
 
 ;;; helm-emoji-data.el ends here

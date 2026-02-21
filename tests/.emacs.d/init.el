@@ -25,6 +25,7 @@
 	:ensure t)
 
 (defun tl/perform-code-checks-in-buffer ()
+	"Perform several code checks in the current buffer."
 	(interactive)
 	(let ((byte-compile-warnings t)
 				(buf (current-buffer)))
